@@ -1,0 +1,7 @@
+custom_rest_api.data:
+  path: '/api/custom-data'
+  defaults:
+    _controller: '\Drupal\custom_rest_api\Controller\ApiController::getData'
+    _title: 'Custom API'
+  requirements:
+    _permission: 'access content'
